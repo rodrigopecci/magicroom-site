@@ -6,6 +6,7 @@ Static website for Magic Room, hosted on GitHub Pages.
 - `/tile-match/` Tile Match support and FAQ (App Store "Support URL")
 - `/privacy/` Privacy Policy (App Store "Privacy Policy URL", in-game Privacy button)
 - `/terms/` Terms of Use (in-game Terms button)
+- `/in-its-place/` In Its Place: support and FAQ; `/in-its-place/privacy/`, `/in-its-place/terms/` (in-game links). The same in `/pt/in-its-place/` and `/es/in-its-place/`
 - `/app-ads.txt` AdMob authorized sellers file
 
 No build step. Edit the HTML and push to `main`.
