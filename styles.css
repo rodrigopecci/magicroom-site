@@ -79,6 +79,8 @@ section > .wrap > h2 { font-size: 1.7rem; margin: 0 0 22px; }
 }
 .game-icon span { background: rgba(255,255,255,0.92); border-radius: 7px; box-shadow: 0 2px 0 rgba(0,0,0,0.12); }
 .game-icon span:nth-child(3n+2) { background: #fff3d6; }
+.game-picture { width: 120px; height: 120px; border-radius: 28px; display: block; box-shadow: 0 12px 30px rgba(0,0,0,0.35); }
+.card.game + .card.game { margin-top: 18px; }
 .game h3 { margin: 0 0 6px; font-size: 1.5rem; }
 .game p { margin: 0 0 14px; color: var(--muted); }
 
@@ -128,5 +130,6 @@ footer.site a:hover { color: var(--text); }
   .hero { padding: 64px 0 48px; }
   .game { grid-template-columns: 1fr; text-align: left; }
   .game-icon { width: 96px; height: 96px; border-radius: 22px; padding: 14px; gap: 5px; }
+  .game-picture { width: 96px; height: 96px; border-radius: 22px; }
   .card { padding: 22px; }
 }
